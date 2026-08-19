@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_sas_program_capstone",
+  "source_file": "SAS Program Capstone.sas",
+  "source_blob_sha": "a6155b17fcf8b5c92f3859acb299f236a956408f",
+  "source_commit": "a9afe3ee67a0a7367982c1b1512ad8d487fbfcef",
+  "notes": "Main ETL pipeline: imports monthly NPS recreation-visit data, cleans/sorts/renames/derives totalvisits, filters to Great Smoky Mountains NP + Yellowstone NP, then PRINT/UNIVARIATE/CORR. Substituted the xlsx PROC IMPORT + external LIBNAME for an inline DATALINES sample (20 rows, 3 parks incl. Zion NP which sits outside the filter) with the same columns; all logic unchanged."
+}

@@ -1,0 +1,44 @@
+        Model Information         
+
+Item                         Value
+----------------------  ----------
+Response Variable       Recreation
+Distribution                normal
+Link Function             identity
+Number of Observations          18
+
+                  Analysis of Maximum Likelihood Parameter Estimates                  
+
+Parameter                           DF     Estimate  Std Error  Chi-Square  Pr > ChiSq
+----------------------------  --------  -----------  ---------  ----------  ----------
+Intercept                            1   93500.0000          .      0.0000      1.0000
+Month1                               1  -62900.0000          .      0.0000      1.0000
+Month12                              1  -63800.0000          .      0.0000      1.0000
+ParkGreat Smoky Mountains NP         1   41800.0000          .      0.0000      1.0000
+Year2019                             1   -4500.0000          .      0.0000      1.0000
+Year2020                             1  -22500.0000          .      0.0000      1.0000
+totalvisits101864                    1  -14800.0000          .      0.0000      1.0000
+totalvisits10504                     1  -15400.0000          .      0.0000      1.0000
+totalvisits11046                     1  -19400.0000          .      0.0000      1.0000
+totalvisits125085                    1  -10300.0000          .      0.0000      1.0000
+totalvisits136435                    1   -4100.0000          .      0.0000      1.0000
+totalvisits16495                     1  -10900.0000          .      0.0000      1.0000
+totalvisits17471                     1  -14500.0000          .      0.0000      1.0000
+totalvisits31108                     1  -19800.0000          .      0.0000      1.0000
+totalvisits46781                     1  -22670.0000          .      0.0000      1.0000
+totalvisits50524                     1  -23500.0000          .      0.0000      1.0000
+totalvisits53899                     1    3000.0000          .      0.0000      1.0000
+totalvisits70168                     1    1000.0000          .      0.0000      1.0000
+
+        Criteria For Assessing Goodness Of Fit        
+
+Criterion                      DF      Value  Value/DF
+-----------------------  --------  ---------  --------
+Deviance                        0     0.0000          
+Scaled Deviance                 0     0.0000          
+Pearson Chi-Square              0     0.0000          
+Scaled Pearson X2               0     0.0000          
+Log Likelihood                      406.7614          
+Full Log Likelihood                 406.7614          
+AIC (smaller is better)            -775.5229          
+BIC (smaller is better)            -758.6058          

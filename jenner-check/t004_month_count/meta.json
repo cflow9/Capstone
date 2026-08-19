@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_month_count",
+  "source_file": "Month Count.sas",
+  "source_blob_sha": "4191a44946d9f659d5a4a620d2ae32fd78c61607",
+  "source_commit": "a9afe3ee67a0a7367982c1b1512ad8d487fbfcef",
+  "notes": "PROC SGPLOT simple vbar of Month counts with datalabel. Substituted external LIBNAME for an inline DATALINES sample; SGPLOT step unchanged."
+}

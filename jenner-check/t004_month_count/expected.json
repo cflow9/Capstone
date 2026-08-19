@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-19T06:47:22.160135Z",
+  "_captured_run_id": "r_437dc5b522eb40c59dbb2b164e8aec98",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote filteredMonthlyData (18 rows, 5 columns).",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
