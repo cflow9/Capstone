@@ -1,0 +1,392 @@
+
+  Obs                      Park  Year  Month  RecreationVisits  NonRecreationVisits  RVCampers  TentCampers  BackcountryCampers  ConcessionerCamping  ConcessionerLodging  MiscOvernightStays  NonRecreationOvernightStays
+-----  ------------------------  ----  -----  ----------------  -------------------  ---------  -----------  ------------------  -------------------  -------------------  ------------------  ---------------------------
+    1  Great Smoky Mountains NP  2019      1             45230                 1200         15           80                  20                    5                   10                   3                            .
+    2  Great Smoky Mountains NP  2019      6            120500                 3400        220          650                  90                   40                  120                  15                            .
+    3  Great Smoky Mountains NP  2019     12             68000                 1800         60          200                  35                   10                   30                   5                            .
+    4  Great Smoky Mountains NP  2020      1             30100                  900         10           50                  12                    3                    6                   2                            .
+    5  Great Smoky Mountains NP  2020      6             98000                 2900        180          500                  70                   30                   95                  10                            .
+    6  Great Smoky Mountains NP  2020     12             52000                 1400         45          150                  25                    8                   22                   4                            .
+    7  Great Smoky Mountains NP  2021      1             48900                 1250         18           85                  22                    6                   11                   3                            .
+    8  Great Smoky Mountains NP  2021      6            131200                 3600        240          700                 100                   45                  130                  18                            .
+    9  Great Smoky Mountains NP  2021     12             71500                 1900         65          210                  38                   11                   32                   6                            .
+   10  Yellowstone NP            2019      1             15200                  600         90          300                  40                   60                  150                  20                            .
+   11  Yellowstone NP            2019      6             89000                 2100        410         1200                 180                  220                  480                  80                            .
+   12  Yellowstone NP            2019     12              9800                  300         25           90                  15                   20                   45                   6                            .
+   13  Yellowstone NP            2020      1              8100                  350         50          160                  22                   35                   80                  12                            .
+   14  Yellowstone NP            2020      6             71000                 1700        340          980                 150                  190                  410                  65                            .
+   15  Yellowstone NP            2020     12              7200                  250         18           70                  11                   15                   33                   4                            .
+   16  Yellowstone NP            2021      1             16100                  640         95          315                  42                   63                  158                  21                            .
+   17  Yellowstone NP            2021      6             93500                 2200        430         1260                 190                  230                  505                  84                            .
+   18  Yellowstone NP            2021     12             10300                  320         27           95                  16                   21                   47                   7                            .
+   19  Zion NP                   2019      6             45000                 1100        140          410                  60                   70                  160                  25                            .
+   20  Zion NP                   2020      6             38000                  950        120          350                  50                   60                  135                  20                            .
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: parks.monthlydata
+Observations:  20
+Variables:     12
+
+Variables (in alphabetical order):
+
+  #  Variable                     Type    Len  Format  Label
+---  ---------------------------  ----  -----  ------  -----
+  1  BackcountryCampers            Num      8          
+  2  ConcessionerCamping           Num      8          
+  3  ConcessionerLodging           Num      8          
+  4  MiscOvernightStays            Num      8          
+  5  Month                         Num      8          
+  6  NonRecreationOvernightStays   Num      8          
+  7  NonRecreationVisits           Num      8          
+  8  Park                         Char     40          
+  9  RecreationVisits              Num      8          
+ 10  RVCampers                     Num      8          
+ 11  TentCampers                   Num      8          
+ 12  Year                          Num      8          
+
+-------------------------------------------------------------------------------
+
+
+  Obs                      Park  Year  Month  Recreation  totalvisits
+-----  ------------------------  ----  -----  ----------  -----------
+    1  Great Smoky Mountains NP  2019      1   45,230.00        46563
+    2  Great Smoky Mountains NP  2019      6  120,500.00       125035
+    3  Great Smoky Mountains NP  2019     12   68,000.00        70140
+    4  Great Smoky Mountains NP  2020      1   30,100.00        31083
+    5  Great Smoky Mountains NP  2020      6   98,000.00       101785
+    6  Great Smoky Mountains NP  2020     12   52,000.00        53654
+    7  Great Smoky Mountains NP  2021      1   48,900.00        50295
+    8  Great Smoky Mountains NP  2021      6  131,200.00       136033
+    9  Great Smoky Mountains NP  2021     12   71,500.00        73762
+   10  Yellowstone NP            2019      1   15,200.00        16460
+   11  Yellowstone NP            2019      6   89,000.00        93670
+   12  Yellowstone NP            2019     12    9,800.00        10301
+   13  Yellowstone NP            2020      1    8,100.00         8809
+   14  Yellowstone NP            2020      6   71,000.00        74835
+   15  Yellowstone NP            2020     12    7,200.00         7601
+   16  Yellowstone NP            2021      1   16,100.00        17434
+   17  Yellowstone NP            2021      6   93,500.00        98399
+   18  Yellowstone NP            2021     12   10,300.00        10833
+   19  Zion NP                   2019      6   45,000.00        46965
+   20  Zion NP                   2020      6   38,000.00        39685
+
+  Obs                      Park  Year  Month  Recreation  totalvisits
+-----  ------------------------  ----  -----  ----------  -----------
+    1  Great Smoky Mountains NP  2019      1   45,230.00        46563
+    2  Great Smoky Mountains NP  2019      6  120,500.00       125035
+    3  Great Smoky Mountains NP  2019     12   68,000.00        70140
+    4  Great Smoky Mountains NP  2020      1   30,100.00        31083
+    5  Great Smoky Mountains NP  2020      6   98,000.00       101785
+    6  Great Smoky Mountains NP  2020     12   52,000.00        53654
+    7  Great Smoky Mountains NP  2021      1   48,900.00        50295
+    8  Great Smoky Mountains NP  2021      6  131,200.00       136033
+    9  Great Smoky Mountains NP  2021     12   71,500.00        73762
+   10  Yellowstone NP            2019      1   15,200.00        16460
+   11  Yellowstone NP            2019      6   89,000.00        93670
+   12  Yellowstone NP            2019     12    9,800.00        10301
+   13  Yellowstone NP            2020      1    8,100.00         8809
+   14  Yellowstone NP            2020      6   71,000.00        74835
+   15  Yellowstone NP            2020     12    7,200.00         7601
+   16  Yellowstone NP            2021      1   16,100.00        17434
+   17  Yellowstone NP            2021      6   93,500.00        98399
+   18  Yellowstone NP            2021     12   10,300.00        10833
+
+  Obs                      Park  Year  Month  Recreation  totalvisits
+-----  ------------------------  ----  -----  ----------  -----------
+    1  Great Smoky Mountains NP  2019      1   45,230.00        46563
+    2  Great Smoky Mountains NP  2019      6  120,500.00       125035
+    3  Great Smoky Mountains NP  2019     12   68,000.00        70140
+    4  Great Smoky Mountains NP  2020      1   30,100.00        31083
+    5  Great Smoky Mountains NP  2020      6   98,000.00       101785
+    6  Great Smoky Mountains NP  2020     12   52,000.00        53654
+    7  Great Smoky Mountains NP  2021      1   48,900.00        50295
+    8  Great Smoky Mountains NP  2021      6  131,200.00       136033
+    9  Great Smoky Mountains NP  2021     12   71,500.00        73762
+   10  Yellowstone NP            2019      1   15,200.00        16460
+   11  Yellowstone NP            2019      6   89,000.00        93670
+   12  Yellowstone NP            2019     12    9,800.00        10301
+   13  Yellowstone NP            2020      1    8,100.00         8809
+   14  Yellowstone NP            2020      6   71,000.00        74835
+   15  Yellowstone NP            2020     12    7,200.00         7601
+   16  Yellowstone NP            2021      1   16,100.00        17434
+   17  Yellowstone NP            2021      6   93,500.00        98399
+   18  Yellowstone NP            2021     12   10,300.00        10833
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  Year
+
+                                                        Moments
+
+N                                 18    Sum Weights                       18
+Mean                     2020.000000    Sum Observations        36360.000000
+Std Deviation               0.840168    Variance                    0.705882
+Skewness                   -0.000000    Kurtosis                   -1.593750
+Uncorrected SS        73447212.000000    Corrected SS               12.000000
+Coeff Variation             0.041592    Std Error Mean              0.198030
+
+          Basic Statistical Measures          
+
+Location               Variability            
+--------  -----------  -------------  --------
+Mean      2020.000000  Std Deviation  0.840168
+Median    2020.000000  Variance       0.705882
+Mode      2019.000000  Range          2.000000
+
+     NOTE: The mode displayed is the smallest of 3 modes with a count of 6.
+
+Quantiles (Definition 5)
+
+Quantile       Estimate
+----------  -----------
+0% Min      2019.000000
+1%          2019.000000
+5%          2019.000000
+10%         2019.000000
+25% Q1      2019.000000
+50% Median  2020.000000
+75% Q3      2021.000000
+90%         2021.000000
+95%         2021.000000
+99%         2021.000000
+100% Max    2021.000000
+
+            Extreme Observations            
+
+       Lowest                 Highest
+      Value       Obs        Value       Obs
+-----------  --------  -----------  --------
+2019.000000         1  2021.000000         8
+2019.000000         2  2021.000000         9
+2019.000000         3  2021.000000        16
+2019.000000        10  2021.000000        17
+2019.000000        11  2021.000000        18
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   10200.5    Pr > |t|    <.0001
+                                    Sign           M         9    Pr >= |M|   <.0001
+                                    Signed Rank    S      85.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  Month
+
+                                                        Moments
+
+N                                 18    Sum Weights                       18
+Mean                        6.333333    Sum Observations          114.000000
+Std Deviation               4.627285    Variance                   21.411765
+Skewness                    0.121116    Kurtosis                   -1.593750
+Uncorrected SS           1086.000000    Corrected SS              364.000000
+Coeff Variation            73.062392    Std Error Mean              1.090661
+
+         Basic Statistical Measures         
+
+Location            Variability             
+--------  --------  -------------  ---------
+Mean      6.333333  Std Deviation   4.627285
+Median    6.000000  Variance       21.411765
+Mode      1.000000  Range          11.000000
+
+     NOTE: The mode displayed is the smallest of 3 modes with a count of 6.
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min       1.000000
+1%           1.000000
+5%           1.000000
+10%          1.000000
+25% Q1       1.000000
+50% Median   6.000000
+75% Q3      12.000000
+90%         12.000000
+95%         12.000000
+99%         12.000000
+100% Max    12.000000
+
+         Extreme Observations          
+
+      Lowest              Highest
+   Value       Obs      Value       Obs
+--------  --------  ---------  --------
+1.000000         1  12.000000         6
+1.000000         4  12.000000         9
+1.000000         7  12.000000        12
+1.000000        10  12.000000        15
+1.000000        13  12.000000        18
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  5.806874    Pr > |t|    <.0001
+                                    Sign           M         9    Pr >= |M|   <.0001
+                                    Signed Rank    S      85.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  Recreation
+
+                                                        Moments
+
+N                                 18    Sum Weights                       18
+Mean                    54757.222222    Sum Observations       985630.000000
+Std Deviation           40340.194494    Variance              1627331291.830065
+Skewness                    0.400912    Kurtosis                   -0.984136
+Uncorrected SS        81634992900.000000    Corrected SS          27664631961.111111
+Coeff Variation            73.671002    Std Error Mean           9508.275027
+
+               Basic Statistical Measures               
+
+Location                Variability                     
+--------  ------------  -------------  -----------------
+Mean      54757.222222  Std Deviation       40340.194494
+Median    50450.000000  Variance       1627331291.830065
+Mode                 .  Range              124000.000000
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min        7,200.00
+1%            7,200.00
+5%            7,200.00
+10%           8,100.00
+25% Q1       15,200.00
+50% Median   50,450.00
+75% Q3       89,000.00
+90%         120,500.00
+95%         131,200.00
+99%         131,200.00
+100% Max    131,200.00
+
+          Extreme Observations           
+
+      Lowest               Highest
+    Value       Obs       Value       Obs
+---------  --------  ----------  --------
+ 7,200.00        15   89,000.00        11
+ 8,100.00        13   93,500.00        17
+ 9,800.00        12   98,000.00         5
+10,300.00        18  120,500.00         2
+15,200.00        10  131,200.00         8
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  5.758902    Pr > |t|    <.0001
+                                    Sign           M         9    Pr >= |M|   <.0001
+                                    Signed Rank    S      85.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  totalvisits
+
+                                                        Moments
+
+N                                 18    Sum Weights                       18
+Mean                    57038.444444    Sum Observations      1026692.000000
+Std Deviation           41890.248923    Variance              1754792954.849674
+Skewness                    0.403060    Kurtosis                   -1.009737
+Uncorrected SS        88392394836.000000    Corrected SS          29831480232.444450
+Coeff Variation            73.442131    Std Error Mean           9873.626360
+
+               Basic Statistical Measures               
+
+Location                Variability                     
+--------  ------------  -------------  -----------------
+Mean      57038.444444  Std Deviation       41890.248923
+Median    51974.500000  Variance       1754792954.849674
+Mode                 .  Range              128432.000000
+
+Quantiles (Definition 5) 
+
+Quantile         Estimate
+----------  -------------
+0% Min        7601.000000
+1%            7601.000000
+5%            7601.000000
+10%           8809.000000
+25% Q1       16460.000000
+50% Median   51974.500000
+75% Q3       93670.000000
+90%         125035.000000
+95%         136033.000000
+99%         136033.000000
+100% Max    136033.000000
+
+             Extreme Observations              
+
+        Lowest                  Highest
+       Value       Obs          Value       Obs
+------------  --------  -------------  --------
+ 7601.000000        15   93670.000000        11
+ 8809.000000        13   98399.000000        17
+10301.000000        12  101785.000000         5
+10833.000000        18  125035.000000         2
+16460.000000        10  136033.000000         8
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  5.776849    Pr > |t|    <.0001
+                                    Sign           M         9    Pr >= |M|   <.0001
+                                    Signed Rank    S      85.5    Pr >= |S|   <.0001
+
+                                                     Bivariate Data
+
+                    The CORR Procedure
+           4 Variables:    Year   Recreation   totalvisits   Month
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+Year                9   2020.00000      0.86603   18180.00000   2019.00000    2021.00000
+Recreation          9  73936.66667  35215.82883    665,430.00  30100.00000  131200.00000
+totalvisits         9  76483.33333  36665.15526  688350.00000  31083.00000  136033.00000
+Month               9      6.33333      4.76970      57.00000      1.00000      12.00000
+   Pearson Correlation Coefficients, N = 9
+          Prob > |r| under H0: Rho=0
+                Year  Recreation  totalvisits     Month
+--------  --------  --------  --------  --------
+Year       1.00000   0.07324   0.07225   0.00000
+              .       0.8515    0.8535    1.0000
+Recreation   0.07324   1.00000   0.99999   0.22775
+            0.8515      .       <.0001    0.5556
+totalvisits   0.07225   0.99999   1.00000   0.22600
+            0.8535    <.0001      .       0.5588
+Month      0.00000   0.22775   0.22600   1.00000
+            1.0000    0.5556    0.5588      .
+                    The CORR Procedure
+           4 Variables:    Year   Recreation   totalvisits   Month
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+Year                9   2020.00000      0.86603   18180.00000  2019.00000   2021.00000
+Recreation          9  35577.77778  37286.18302    320,200.00  7200.00000  93500.00000
+totalvisits         9  37593.55556  39164.62798  338342.00000  7601.00000  98399.00000
+Month               9      6.33333      4.76970      57.00000     1.00000     12.00000
+   Pearson Correlation Coefficients, N = 9
+          Prob > |r| under H0: Rho=0
+                Year  Recreation  totalvisits     Month
+--------  --------  --------  --------  --------
+Year       1.00000   0.02284   0.02298   0.00000
+              .       0.9535    0.9532    1.0000
+Recreation   0.02284   1.00000   0.99999  -0.09835
+            0.9535      .       <.0001    0.8012
+totalvisits   0.02298   0.99999   1.00000  -0.10297
+            0.9532    <.0001      .       0.7921
+Month      0.00000  -0.09835  -0.10297   1.00000
+            1.0000    0.8012    0.7921      .

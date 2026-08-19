@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-19T06:47:13.873750Z",
+  "_captured_run_id": "r_a60b6e249ee14ee8b975d68ba01e9304",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC GENMOD using R wrapper",
+    "NOTE:   Model fitted successfully with 18 observations",
+    "NOTE: Response Variable: RECREATION"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

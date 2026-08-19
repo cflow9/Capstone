@@ -1,0 +1,100 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library PARKS uses 1 concatenated paths.
+NOTE: Library RESULTS uses 1 concatenated paths.
+NOTE: Option VALIDVARNAME changed to ANY.
+NOTE: DATA Parks.monthlyData
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote Parks.monthlyData (20 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=parks.monthlydata
+
+NOTE: PROC PRINT completed: 20 observations printed, 12 variables
+NOTE: PROC CONTENTS data=parks.monthlydata
+
+NOTE: PROC CONTENTS completed: 20 observations, 12 variables
+NOTE: DATA Parks.MonthlySummaryData
+
+Non Recreation Overnight Stays is missing from the data set
+Non Recreation Overnight Stays is missing from the data set
+Non Recreation Overnight Stays is missing from the data set
+Non Recreation Overnight Stays is missing from the data set
+Non Recreation Overnight Stays is missing from the data set
+Non Recreation Overnight Stays is missing from the data set
+Non Recreation Overnight Stays is missing from the data set
+Non Recreation Overnight Stays is missing from the data set
+Non Recreation Overnight Stays is missing from the data set
+Non Recreation Overnight Stays is missing from the data set
+Non Recreation Overnight Stays is missing from the data set
+Non Recreation Overnight Stays is missing from the data set
+Non Recreation Overnight Stays is missing from the data set
+Non Recreation Overnight Stays is missing from the data set
+Non Recreation Overnight Stays is missing from the data set
+Non Recreation Overnight Stays is missing from the data set
+Non Recreation Overnight Stays is missing from the data set
+Non Recreation Overnight Stays is missing from the data set
+Non Recreation Overnight Stays is missing from the data set
+Non Recreation Overnight Stays is missing from the data set
+
+NOTE: Read 20 rows from Parks.monthlydata.
+NOTE: Wrote Parks.MonthlySummaryData (20 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=parks.MonthlySummaryData
+
+NOTE: Read 20 rows from parks.MonthlySummaryData.
+NOTE: Wrote Parks.MonthlySorted (20 rows, 13 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA Parks.MonthlyClean
+
+
+NOTE: Read 20 rows from Parks.MonthlySorted.
+NOTE: Wrote Parks.MonthlyClean (20 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA Results.MonthlyCleanData
+
+
+NOTE: Read 20 rows from Parks.MonthlyClean.
+NOTE: Wrote Results.MonthlyCleanData (20 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=Results.MonthlyCleanData
+
+NOTE: PROC PRINT completed: 20 observations printed, 5 variables
+NOTE: DATA Parks.filteredMonthlyData
+
+
+NOTE: Read 18 rows from Parks.monthlyClean.
+NOTE: Wrote Parks.filteredMonthlyData (18 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=parks.filteredMonthlyData
+
+NOTE: PROC PRINT completed: 18 observations printed, 5 variables
+NOTE: DATA Results.filteredMonthlyData
+
+
+NOTE: Read 18 rows from parks.filteredmonthlydata.
+NOTE: Wrote Results.filteredMonthlyData (18 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=Results.filteredMonthlyData
+
+NOTE: PROC PRINT completed: 18 observations printed, 5 variables
+NOTE: PROC UNIVARIATE
+NOTE: ODS Graphics is ON (width=640px, height=480px, format=SVG).
+NOTE: Option TITLE changed to Bivariate Data.
+NOTE: PROC CORR data=Parks.filteredMonthlyData
+
+NOTE: ODS plot written: corr_heatmap.spec.json
+NOTE: PROC CORR ODS Graphics generated.

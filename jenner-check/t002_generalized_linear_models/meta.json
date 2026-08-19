@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_generalized_linear_models",
+  "source_file": "Generalized Linear Models.sas",
+  "source_blob_sha": "b0fb5c0a9934e788a1ac6f1db85da0501dac74f1",
+  "source_commit": "a9afe3ee67a0a7367982c1b1512ad8d487fbfcef",
+  "notes": "PROC GENMOD modeling Recreation visits by Month/Park/Year/totalvisits (normal dist, param=glm). Substituted external LIBNAME PARKS.FILTEREDMONTHLYDATA for an inline DATALINES sample with the same column shape; GENMOD step unchanged."
+}

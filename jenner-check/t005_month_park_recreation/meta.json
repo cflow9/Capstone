@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_month_park_recreation",
+  "source_file": "Month Park Recreation.sas",
+  "source_blob_sha": "9e93ea539d689c9cceb2f5d838f95e093ac52480",
+  "source_commit": "a9afe3ee67a0a7367982c1b1512ad8d487fbfcef",
+  "notes": "Three PROC SGPLOT clustered vbar charts (Park x Month groups) for Recreation, totalvisits, and Year. Substituted external LIBNAME for an inline DATALINES sample; SGPLOT steps unchanged."
+}
